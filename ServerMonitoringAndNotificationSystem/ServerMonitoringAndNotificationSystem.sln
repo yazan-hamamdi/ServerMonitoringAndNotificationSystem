@@ -5,11 +5,15 @@ VisualStudioVersion = 17.11.35327.3
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "ServerMonitoringAndNotificationSystem", "ServerMonitoringAndNotificationSystem\ServerMonitoringAndNotificationSystem.csproj", "{4306BD7D-8CB6-4D48-866C-A1C209E1E9BC}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RabbitMQService", "RabbitMQService\RabbitMQService.csproj", "{17F864C9-5323-4663-8BFD-1C60FEB6ABE8}"
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "RabbitMQService", "RabbitMQService\RabbitMQService.csproj", "{17F864C9-5323-4663-8BFD-1C60FEB6ABE8}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ServerMonitoringAndNotificationSystem.Domin", "ServerMonitoringAndNotificationSystem.Domin\ServerMonitoringAndNotificationSystem.Domin.csproj", "{43D4A119-7DB8-45F7-B0F9-332EB90D3021}"
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "ServerMonitoringAndNotificationSystem.Domin", "ServerMonitoringAndNotificationSystem.Domin\ServerMonitoringAndNotificationSystem.Domin.csproj", "{43D4A119-7DB8-45F7-B0F9-332EB90D3021}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ServerMonitoringAndNotificationSystem.Service", "ServerMonitoringAndNotificationSystem.Service\ServerMonitoringAndNotificationSystem.Service.csproj", "{55D9EE68-8FE7-4005-A117-0514489801C6}"
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "ServerMonitoringAndNotificationSystem.Service", "ServerMonitoringAndNotificationSystem.Service\ServerMonitoringAndNotificationSystem.Service.csproj", "{55D9EE68-8FE7-4005-A117-0514489801C6}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "ServerMonitoringAndNotificationSystem.Db", "ServerMonitoringAndNotificationSystem.Db\ServerMonitoringAndNotificationSystem.Db.csproj", "{5F1F3602-FC65-4E84-9379-B33568AF87B7}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ServerMonitoringAndNotificationSystem.SignalR", "ServerMonitoringAndNotificationSystem.SignalR\ServerMonitoringAndNotificationSystem.SignalR.csproj", "{99F7917B-D67F-4EBA-AFAE-886B6386282E}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -33,6 +37,14 @@ Global
 		{55D9EE68-8FE7-4005-A117-0514489801C6}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{55D9EE68-8FE7-4005-A117-0514489801C6}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{55D9EE68-8FE7-4005-A117-0514489801C6}.Release|Any CPU.Build.0 = Release|Any CPU
+		{5F1F3602-FC65-4E84-9379-B33568AF87B7}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5F1F3602-FC65-4E84-9379-B33568AF87B7}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5F1F3602-FC65-4E84-9379-B33568AF87B7}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5F1F3602-FC65-4E84-9379-B33568AF87B7}.Release|Any CPU.Build.0 = Release|Any CPU
+		{99F7917B-D67F-4EBA-AFAE-886B6386282E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{99F7917B-D67F-4EBA-AFAE-886B6386282E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{99F7917B-D67F-4EBA-AFAE-886B6386282E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{99F7917B-D67F-4EBA-AFAE-886B6386282E}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE

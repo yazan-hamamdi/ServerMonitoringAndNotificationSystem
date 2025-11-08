@@ -14,6 +14,7 @@
 
   <ItemGroup>
     <ProjectReference Include="..\RabbitMQService\RabbitMQService.csproj" />
+    <ProjectReference Include="..\ServerMonitoringAndNotificationSystem.Db\ServerMonitoringAndNotificationSystem.Db.csproj" />
     <ProjectReference Include="..\ServerMonitoringAndNotificationSystem.Domin\ServerMonitoringAndNotificationSystem.Domin.csproj" />
     <ProjectReference Include="..\ServerMonitoringAndNotificationSystem.Service\ServerMonitoringAndNotificationSystem.Service.csproj" />
   </ItemGroup>

@@ -24,6 +24,7 @@ namespace ServerMonitoringAndNotificationSystem.Services
             while (!token.IsCancellationRequested)
             {
                 var stats = await _collector.CollectStatisticsAsync();
+                stats.ServerIdentifier = _config.ServerIdentifier;
                 await _producer.ProduceAsync($"ServerStatistics.{_config.ServerIdentifier}", stats);
 
                 await Task.Delay(TimeSpan.FromSeconds(_config.SamplingIntervalSeconds), token);
