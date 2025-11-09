@@ -15,6 +15,8 @@ Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "ServerMonitoringAndNotifica
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ServerMonitoringAndNotificationSystem.SignalR", "ServerMonitoringAndNotificationSystem.SignalR\ServerMonitoringAndNotificationSystem.SignalR.csproj", "{99F7917B-D67F-4EBA-AFAE-886B6386282E}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ServerMonitoring.SignalR.Consumer", "ServerMonitoring.SignalR.Consumer\ServerMonitoring.SignalR.Consumer.csproj", "{D640A3E5-F7C2-4F3F-ABFA-A7AD012AEFEB}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -45,6 +47,10 @@ Global
 		{99F7917B-D67F-4EBA-AFAE-886B6386282E}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{99F7917B-D67F-4EBA-AFAE-886B6386282E}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{99F7917B-D67F-4EBA-AFAE-886B6386282E}.Release|Any CPU.Build.0 = Release|Any CPU
+		{D640A3E5-F7C2-4F3F-ABFA-A7AD012AEFEB}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D640A3E5-F7C2-4F3F-ABFA-A7AD012AEFEB}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D640A3E5-F7C2-4F3F-ABFA-A7AD012AEFEB}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D640A3E5-F7C2-4F3F-ABFA-A7AD012AEFEB}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
